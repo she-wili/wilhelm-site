@@ -16,3 +16,10 @@ a {color:#599B93;}
 div.info p {
   color: #3d776f
 }
+body {font-family: Heebo, arial, "sans-serif";}
+h1 {font-family: "Frank Ruhl Libre" ,"Times New Roman" ,serif;
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 28;
+    letter-spacing: 1px;
+    text-align: right;}
