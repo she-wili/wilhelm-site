@@ -17,9 +17,27 @@ div.info p {
   color: #3d776f
 }
 body {font-family: Heebo, arial, "sans-serif";}
+/*טקסט עיצוב */
 h1 {font-family: "Frank Ruhl Libre" ,"Times New Roman" ,serif;
     font-size: 32px;
     font-weight: 700;
-    line-height: 28;
+    line-height: 28px;
     letter-spacing: 1px;
     text-align: right;}
+
+    h2 {
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 30px;
+    letter-spacing: 0.5px;
+    text-align: right;}
+
+    p {
+    font-size: 18px;
+    line-height: 24px;
+    letter-spacing: 0.3px;
+    text-align: right;}
+
+    .chef-bio span {font-weight: 600;}
+    .info {font-size: 16px;
+          text-align: right;}
